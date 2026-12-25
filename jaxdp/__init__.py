@@ -1,6 +1,6 @@
 """Exact dynamic programming for finite Markov decision processes in JAX."""
 
-__version__ = "0.4.0"
+__version__ = "0.4.1"
 
 from jaxdp import mapping as mapping
 from jaxdp import operator as operator

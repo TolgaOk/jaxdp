@@ -2,7 +2,7 @@
 
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)](https://www.python.org)
 [![JAX 0.8+](https://img.shields.io/badge/JAX-0.8%2B-green)](https://github.com/jax-ml/jax)
-[![version](https://img.shields.io/badge/version-0.4.0-orange)](https://github.com/TolgaOk/jaxdp)
+[![version](https://img.shields.io/badge/version-0.4.1-orange)](https://github.com/TolgaOk/jaxdp)
 
 Exact dynamic programming (DP) for finite Markov decision processes (MDPs) in JAX.
 
@@ -69,7 +69,7 @@ If you use `jaxdp` in your research, please cite:
   author  = {Tolga Ok},
   title   = {{jaxdp}: Exact dynamic programming for finite Markov decision processes in JAX},
   year    = {2026},
-  version = {0.4.0},
+  version = {0.4.1},
   url     = {https://github.com/TolgaOk/jaxdp},
 }
 ```
